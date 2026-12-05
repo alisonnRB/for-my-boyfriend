@@ -1,0 +1,31 @@
+.hearts {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.hearts span {
+  position: absolute;
+  top: 100%;
+  line-height: 1;
+  color: var(--heart-color, var(--coral));
+  animation: float-up linear infinite;
+}
+
+@keyframes float-up {
+  0% {
+    transform: translate(0, 0) rotate(-12deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.4;
+  }
+  50% {
+    transform: translate(24px, -55vh) rotate(14deg);
+  }
+  100% {
+    transform: translate(-12px, -112vh) rotate(-10deg);
+    opacity: 0;
+  }
+}
